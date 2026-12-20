@@ -1,0 +1,1 @@
+{"name":"ESG Fund Transactions by Currency","filters":[{"field":"esg_flag","op":"eq","value":1}],"groupBy":["currency","type"],"columns":["currency","type","total_amount","count"],"aggregates":{"total_amount":{"field":"amount","fn":"sum"},"count":{"fn":"count"}}}

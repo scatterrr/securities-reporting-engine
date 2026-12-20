@@ -1,0 +1,1 @@
+{"name":"Dividend Report by Account","filters":[{"field":"type","op":"eq","value":"dividend"}],"groupBy":["account_id","currency"],"columns":["account_id","currency","total_amount","count"],"aggregates":{"total_amount":{"field":"amount","fn":"sum"},"count":{"fn":"count"}},"sort":[{"field":"total_amount","dir":"desc"}]}
