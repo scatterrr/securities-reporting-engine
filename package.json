@@ -1,1 +1,13 @@
-{"name":"securities-reporting-engine","version":"1.0.0","type":"module","scripts":{"test":"vitest run"},"devDependencies":{"typescript":"^5.6.0","vitest":"^2.1.0"}}
+{
+  "name": "securities-reporting-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test 'tests/**/*.test.ts'",
+    "report": "node src/cli.ts"
+  },
+  "description": "Config-driven report generation for securities back-office reporting (dividends, ESG fund transactions)",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
